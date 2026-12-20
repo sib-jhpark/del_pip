@@ -33,3 +33,7 @@
 ## 검증
 
 `node --test tests/*.test.cjs`로 자동 검증을 실행합니다. 실제 크롬 검증은 `tests/manual.html`을 로컬 웹 서버로 열어 진행합니다. 예: 이 폴더에서 `python3 -m http.server 8000` 실행 후 `http://localhost:8000/tests/manual.html` 방문.
+
+## License
+
+Original project materials are covered by the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party materials retain their own terms.
